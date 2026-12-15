@@ -1,0 +1,59 @@
+[
+    {
+        "category": "家具家纺",
+        "commission_rate": 8,
+        "company": "木野家居旗舰店",
+        "designer_id": 4,
+        "designer_name": "瓜瓜",
+        "level": "资深设计师",
+        "monthly_salary": 7000,
+        "note": "6 款主推产品详情页重做，首页视觉统一。",
+        "order_no": "O-20261210-A1B2C3",
+        "started_on": "2026-12-10",
+        "status": "active",
+        "trial_ends_on": ""
+    },
+    {
+        "category": "化妆美容",
+        "commission_rate": 8,
+        "company": "拾光护肤",
+        "designer_id": 3,
+        "designer_name": "小婕",
+        "level": "中级设计师",
+        "monthly_salary": 5800,
+        "note": "精华新品 5 张主图 + 活动 Banner。",
+        "order_no": "O-20261212-D4E5F6",
+        "started_on": "2026-12-12",
+        "status": "trial",
+        "trial_ends_on": "2026-12-15"
+    },
+    {
+        "category": "运动户外",
+        "commission_rate": 8,
+        "company": "铁巢运动户外",
+        "designer_id": 6,
+        "designer_name": "汉宝",
+        "level": "中级设计师",
+        "monthly_salary": 4800,
+        "note": "越野跑鞋系列详情页与站外海报。",
+        "order_no": "O-20261205-G7H8I9",
+        "started_on": "2026-12-05",
+        "status": "active",
+        "trial_ends_on": ""
+    },
+    {
+        "category": "3C数码",
+        "commission_rate": 8,
+        "company": "极昼数码",
+        "designer_id": 2,
+        "designer_name": "俊驰",
+        "level": "高级设计师",
+        "monthly_salary": 6500,
+        "note": "蓝牙耳机新品完整视觉包。",
+        "order_no": "O-20261128-J1K2L3",
+        "started_on": "2026-11-28",
+        "status": "finished",
+        "trial_ends_on": "",
+        "closed_on": "2026-12-14"
+    }
+]

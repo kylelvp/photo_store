@@ -1,0 +1,91 @@
+{
+  "title": "designers",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "avatar": {
+      "type": "string"
+    },
+    "salary": {
+      "type": "integer",
+      "description": "月薪，单位元"
+    },
+    "level": {
+      "type": "string"
+    },
+    "years": {
+      "type": "string"
+    },
+    "gender": {
+      "type": "string"
+    },
+    "age": {
+      "type": "integer"
+    },
+    "city": {
+      "type": "string"
+    },
+    "education": {
+      "type": "string"
+    },
+    "skills": {
+      "type": "string",
+      "description": "逗号分隔的技能标签"
+    },
+    "categories": {
+      "type": "string",
+      "description": "逗号分隔的类目"
+    },
+    "advantage": {
+      "type": "string",
+      "format": "text"
+    },
+    "available": {
+      "type": "boolean"
+    },
+    "rating": {
+      "type": "number"
+    },
+    "orders": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "string",
+      "description": "active/paused/pending"
+    },
+    "contact": {
+      "type": "string"
+    },
+    "joined_at": {
+      "type": "string"
+    },
+    "seed_key": {
+      "type": "string",
+      "description": "原始演示数据 id，用于幂等导入",
+      "unique": true
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "salary",
+    "level",
+    "status"
+  ],
+  "create_only": false
+}

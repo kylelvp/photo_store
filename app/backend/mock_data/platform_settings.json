@@ -1,0 +1,9 @@
+[
+    {
+        "id": 1,
+        "commission": 8,
+        "trial_days": 3,
+        "auto_publish_works": false,
+        "notify_email": "ops@qiaojiang.cn"
+    }
+]

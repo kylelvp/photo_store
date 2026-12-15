@@ -1,0 +1,52 @@
+[
+    {
+        "city": "杭州",
+        "contact_name": "王女士",
+        "contact_phone": "138****2211",
+        "first_seen_on": "2026-11-20",
+        "industry": "服装鞋包",
+        "name": "米果服饰",
+        "scale": "20-50人",
+        "status": "active"
+    },
+    {
+        "city": "广州",
+        "contact_name": "李先生",
+        "contact_phone": "139****2247",
+        "first_seen_on": "2026-12-13",
+        "industry": "化妆美容",
+        "name": "拾光护肤",
+        "scale": "10-20人",
+        "status": "active"
+    },
+    {
+        "city": "成都",
+        "contact_name": "陈女士",
+        "contact_phone": "138****6612",
+        "first_seen_on": "2026-12-14",
+        "industry": "家具家纺",
+        "name": "木野家居旗舰店",
+        "scale": "50-100人",
+        "status": "active"
+    },
+    {
+        "city": "深圳",
+        "contact_name": "赵先生",
+        "contact_phone": "130****4416",
+        "first_seen_on": "2026-12-10",
+        "industry": "3C数码",
+        "name": "极昼数码",
+        "scale": "20-50人",
+        "status": "active"
+    },
+    {
+        "city": "义乌",
+        "contact_name": "周先生",
+        "contact_phone": "133****8890",
+        "first_seen_on": "2026-12-01",
+        "industry": "运动户外",
+        "name": "铁巢运动户外",
+        "scale": "10-20人",
+        "status": "lead"
+    }
+]

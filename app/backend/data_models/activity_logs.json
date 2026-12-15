@@ -1,0 +1,40 @@
+{
+  "title": "activity_logs",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "at": {
+      "type": "string"
+    },
+    "actor": {
+      "type": "string"
+    },
+    "text": {
+      "type": "string",
+      "format": "text"
+    },
+    "seed_key": {
+      "type": "string",
+      "unique": true
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "at",
+    "actor",
+    "text"
+  ],
+  "create_only": false
+}

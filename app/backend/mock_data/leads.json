@@ -1,0 +1,38 @@
+[
+    {
+        "company": "栖山珠宝",
+        "contact": "188****1157",
+        "created_on": "2026-12-15",
+        "intent": "雇佣设计",
+        "lead_no": "L-20261215-A1B2C3",
+        "message": "高客单钻戒需要长期主图与详情页支持，希望推荐有珠宝类目经验的设计师。",
+        "name": "林女士",
+        "owner": "",
+        "source": "contact_form",
+        "status": "new"
+    },
+    {
+        "company": "小满零食铺",
+        "contact": "135****9931",
+        "created_on": "2026-12-14",
+        "intent": "雇佣设计",
+        "lead_no": "L-20261214-D4E5F6",
+        "message": "预算有限，想先试一个月看看产能再决定是否长期合作。",
+        "name": "何先生",
+        "owner": "运营 · Alex",
+        "source": "case_page",
+        "status": "contacted"
+    },
+    {
+        "company": "某服饰产业带协会",
+        "contact": "159****7788",
+        "created_on": "2026-12-12",
+        "intent": "渠道合作",
+        "lead_no": "L-20261212-G7H8I9",
+        "message": "产业带内有 30 余家店铺需要长期美工，希望谈批量合作方案。",
+        "name": "张先生",
+        "owner": "运营 · Alex",
+        "source": "pricing",
+        "status": "qualified"
+    }
+]

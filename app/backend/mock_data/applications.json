@@ -1,0 +1,46 @@
+[
+    {
+        "application_no": "A-20261215-A1B2C3",
+        "categories": "珠宝手表,化妆美容",
+        "city": "杭州",
+        "expected_salary": 5600,
+        "intro": "四年珠宝与饰品品牌视觉经验，主图洁净度与金属反光处理是强项，另有小红书种草图积累。",
+        "level": "中级设计师",
+        "name": "南栀",
+        "phone": "159****3042",
+        "portfolio_url": "https://example.com/portfolio/nanzhi",
+        "status": "pending",
+        "submitted_on": "2026-12-15",
+        "years": "3-5年"
+    },
+    {
+        "application_no": "A-20261214-D4E5F6",
+        "categories": "家电办公,汽车配件",
+        "city": "上海",
+        "expected_salary": 9500,
+        "intro": "家电类目视觉总监，做过吸尘器、洗地机、咖啡机等标品全案，可用三维建模替代实拍。",
+        "level": "专家设计师",
+        "name": "老陈",
+        "phone": "186****5580",
+        "portfolio_url": "https://example.com/portfolio/laochen",
+        "status": "pending",
+        "submitted_on": "2026-12-14",
+        "years": "5年以上"
+    },
+    {
+        "application_no": "A-20261209-G7H8I9",
+        "categories": "食品保健",
+        "city": "厦门",
+        "expected_salary": 4800,
+        "intro": "两年零食与茶叶类目经验，擅长把原料与工艺讲清楚，熟悉平台图片规范。",
+        "level": "中级设计师",
+        "name": "阿柚",
+        "phone": "137****6611",
+        "portfolio_url": "https://example.com/portfolio/ayou",
+        "reviewed_on": "2026-12-10",
+        "reviewer": "运营 · Alex",
+        "status": "approved",
+        "submitted_on": "2026-12-09",
+        "years": "1-2年"
+    }
+]

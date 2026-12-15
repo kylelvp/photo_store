@@ -1,0 +1,35 @@
+[
+    {
+        "commission_amount": 560,
+        "gross_amount": 7000,
+        "net_amount": 6440,
+        "order_id": 1,
+        "order_no": "O-20261210-A1B2C3",
+        "period": "2026-12",
+        "settlement_no": "S-20261215-K1L2M3",
+        "status": "pending"
+    },
+    {
+        "commission_amount": 384,
+        "gross_amount": 4800,
+        "net_amount": 4416,
+        "order_id": 3,
+        "order_no": "O-20261205-G7H8I9",
+        "period": "2026-12",
+        "settlement_no": "S-20261215-N4O5P6",
+        "status": "paid",
+        "paid_on": "2026-12-15"
+    },
+    {
+        "commission_amount": 520,
+        "gross_amount": 6500,
+        "net_amount": 5980,
+        "order_id": 4,
+        "order_no": "O-20261128-J1K2L3",
+        "period": "2026-11",
+        "remark": "订单完结，按实际用工天数结算",
+        "settlement_no": "S-20261201-Q7R8S9",
+        "status": "paid",
+        "paid_on": "2026-12-10"
+    }
+]

@@ -1,0 +1,65 @@
+{
+  "title": "demands",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "shop": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "scenes": {
+      "type": "string"
+    },
+    "budget": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "string"
+    },
+    "brief": {
+      "type": "string",
+      "format": "text"
+    },
+    "status": {
+      "type": "string",
+      "description": "matching/recommended/hired/closed"
+    },
+    "recommended_ids": {
+      "type": "string",
+      "description": "逗号分隔的设计师 id"
+    },
+    "hired_id": {
+      "type": "integer"
+    },
+    "seed_key": {
+      "type": "string",
+      "unique": true
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "shop",
+    "category",
+    "contact",
+    "brief",
+    "status"
+  ],
+  "create_only": false
+}

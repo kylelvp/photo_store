@@ -1,0 +1,46 @@
+{
+  "title": "notices",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "date": {
+      "type": "string"
+    },
+    "tag": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string",
+      "format": "text"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "seed_key": {
+      "type": "string",
+      "unique": true
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "body",
+    "published"
+  ],
+  "create_only": false
+}

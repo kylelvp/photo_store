@@ -1,0 +1,42 @@
+[
+    {
+        "category": "交付延期",
+        "company": "木野家居旗舰店",
+        "contact": "138****6612",
+        "detail": "首页视觉方案延期两天，影响本周上新排期，希望核实扣减方案。",
+        "handler": "",
+        "opened_at": "2026-12-15 09:20",
+        "order_no": "O-20261210-A1B2C3",
+        "priority": "high",
+        "status": "open",
+        "subject": "首页视觉交付延期两天",
+        "ticket_no": "T-20261215-A1B2C3"
+    },
+    {
+        "category": "质量争议",
+        "company": "铁巢运动户外",
+        "contact": "137****8890",
+        "detail": "第二批详情页配色与初版规范不一致，需要重新对齐视觉基准。",
+        "handler": "运营 · 平台客服",
+        "opened_at": "2026-12-14 14:05",
+        "order_no": "O-20261205-G7H8I9",
+        "priority": "normal",
+        "status": "processing",
+        "subject": "详情页配色与规范不一致",
+        "ticket_no": "T-20261214-D4E5F6"
+    },
+    {
+        "category": "退款咨询",
+        "company": "极昼数码",
+        "contact": "130****4416",
+        "detail": "订单提前完结，咨询剩余托管薪资退回时间。",
+        "handler": "运营 · 平台客服",
+        "opened_at": "2026-12-11 10:40",
+        "order_no": "O-20261128-J1K2L3",
+        "priority": "normal",
+        "resolved_note": "已确认按实际用工天数结算，剩余款项 3 个工作日内原路退回。",
+        "status": "resolved",
+        "subject": "完结订单托管薪资退回",
+        "ticket_no": "T-20261211-G7H8I9"
+    }
+]

@@ -1,0 +1,61 @@
+{
+  "title": "settlements",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "settlement_no": {
+      "type": "string",
+      "unique": true
+    },
+    "order_id": {
+      "type": "integer"
+    },
+    "order_no": {
+      "type": "string"
+    },
+    "period": {
+      "type": "string",
+      "description": "结算账期，如 2026-12"
+    },
+    "gross_amount": {
+      "type": "integer"
+    },
+    "commission_amount": {
+      "type": "integer"
+    },
+    "net_amount": {
+      "type": "integer"
+    },
+    "status": {
+      "type": "string",
+      "description": "pending/paid/failed"
+    },
+    "paid_on": {
+      "type": "string"
+    },
+    "remark": {
+      "type": "string",
+      "format": "text"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "settlement_no",
+    "order_id",
+    "period",
+    "status"
+  ],
+  "create_only": false
+}

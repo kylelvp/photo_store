@@ -1,0 +1,59 @@
+{
+  "title": "cms_pages",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "slug": {
+      "type": "string",
+      "unique": true
+    },
+    "title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string",
+      "format": "text"
+    },
+    "body": {
+      "type": "string",
+      "format": "text"
+    },
+    "kind": {
+      "type": "string",
+      "description": "page/faq/case_study"
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "string",
+      "format": "text"
+    },
+    "published": {
+      "type": "boolean"
+    },
+    "updated_on": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "slug",
+    "title",
+    "kind",
+    "published"
+  ],
+  "create_only": false
+}

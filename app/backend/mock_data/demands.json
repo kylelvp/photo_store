@@ -1,0 +1,81 @@
+[
+    {
+        "seed_key": "q1",
+        "shop": "木野家居旗舰店",
+        "category": "家具家纺",
+        "level": "资深设计师",
+        "scenes": "详情页,首页装修",
+        "budget": "5500-7000",
+        "contact": "138****6612",
+        "brief": "客单价 800 以上，现有详情页转化差。需要重做 6 款主推产品的详情页，并统一首页视觉。",
+        "status": "matching",
+        "recommended_ids": "",
+        "created_at": "2026-12-14"
+    },
+    {
+        "seed_key": "q2",
+        "shop": "拾光护肤",
+        "category": "化妆美容",
+        "level": "中级设计师",
+        "scenes": "主图,Banner",
+        "budget": "4500-5500",
+        "contact": "139****2247",
+        "brief": "新品精华上市，需要 5 张主图加一套活动 Banner，风格偏干净植萃，不要大促感。",
+        "status": "recommended",
+        "recommended_ids": "3,1,8",
+        "created_at": "2026-12-13"
+    },
+    {
+        "seed_key": "q3",
+        "shop": "铁巢运动户外",
+        "category": "运动户外",
+        "level": "高级设计师",
+        "scenes": "详情页,海报",
+        "budget": "7000-9000",
+        "contact": "137****8890",
+        "brief": "越野跑鞋系列上新，需要整条产品线的详情页与站外投放海报，风格要硬朗。",
+        "status": "hired",
+        "recommended_ids": "6",
+        "hired_id": 6,
+        "created_at": "2026-12-12"
+    },
+    {
+        "seed_key": "q4",
+        "shop": "小满零食铺",
+        "category": "食品保健",
+        "level": "初级设计师",
+        "scenes": "详情页",
+        "budget": "3000-4500",
+        "contact": "135****9931",
+        "brief": "预算有限，先做两款销量最好的坚果详情页，参考风格已发在沟通记录里。",
+        "status": "matching",
+        "recommended_ids": "",
+        "created_at": "2026-12-11"
+    },
+    {
+        "seed_key": "q5",
+        "shop": "极昼数码",
+        "category": "3C数码",
+        "level": "高级设计师",
+        "scenes": "主图,详情页,首页装修",
+        "budget": "7000-9000",
+        "contact": "130****4416",
+        "brief": "蓝牙耳机新品要打爆，需要一套完整视觉，包含主图、详情页与首页主题装修。",
+        "status": "recommended",
+        "recommended_ids": "2,6",
+        "created_at": "2026-12-10"
+    },
+    {
+        "seed_key": "q6",
+        "shop": "栖山珠宝",
+        "category": "珠宝手表",
+        "level": "专家设计师",
+        "scenes": "主图",
+        "budget": "9000 以上",
+        "contact": "188****1157",
+        "brief": "高客单钻戒，主图洁净度要求高，需具备珠宝类目打光经验。",
+        "status": "closed",
+        "recommended_ids": "5",
+        "created_at": "2026-12-08"
+    }
+]

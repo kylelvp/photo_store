@@ -1,0 +1,71 @@
+{
+  "title": "support_tickets",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "ticket_no": {
+      "type": "string",
+      "unique": true
+    },
+    "order_id": {
+      "type": "integer"
+    },
+    "order_no": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "description": "交付延期/质量争议/退款/其他"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "detail": {
+      "type": "string",
+      "format": "text"
+    },
+    "status": {
+      "type": "string",
+      "description": "open/processing/resolved/closed"
+    },
+    "priority": {
+      "type": "string",
+      "description": "high/normal/low"
+    },
+    "handler": {
+      "type": "string"
+    },
+    "resolved_note": {
+      "type": "string",
+      "format": "text"
+    },
+    "opened_at": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "ticket_no",
+    "subject",
+    "status"
+  ],
+  "create_only": false
+}

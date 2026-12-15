@@ -1,0 +1,73 @@
+{
+  "title": "applications",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "application_no": {
+      "type": "string",
+      "unique": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "years": {
+      "type": "string"
+    },
+    "categories": {
+      "type": "string",
+      "description": "逗号分隔"
+    },
+    "portfolio_url": {
+      "type": "string"
+    },
+    "expected_salary": {
+      "type": "integer"
+    },
+    "intro": {
+      "type": "string",
+      "format": "text"
+    },
+    "status": {
+      "type": "string",
+      "description": "pending/approved/rejected"
+    },
+    "reviewer": {
+      "type": "string"
+    },
+    "reviewed_on": {
+      "type": "string"
+    },
+    "submitted_on": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "application_no",
+    "name",
+    "phone",
+    "status"
+  ],
+  "create_only": false
+}

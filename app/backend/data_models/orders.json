@@ -1,0 +1,79 @@
+{
+  "title": "orders",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "order_no": {
+      "type": "string",
+      "description": "订单编号，业务唯一",
+      "unique": true
+    },
+    "designer_id": {
+      "type": "integer"
+    },
+    "designer_name": {
+      "type": "string",
+      "description": "下单时的设计师姓名快照"
+    },
+    "company": {
+      "type": "string"
+    },
+    "company_id": {
+      "type": "integer"
+    },
+    "category": {
+      "type": "string"
+    },
+    "level": {
+      "type": "string"
+    },
+    "monthly_salary": {
+      "type": "integer",
+      "description": "月薪，单位元"
+    },
+    "commission_rate": {
+      "type": "integer",
+      "description": "平台服务费率，百分比"
+    },
+    "status": {
+      "type": "string",
+      "description": "pending/trial/active/finished/cancelled"
+    },
+    "started_on": {
+      "type": "string"
+    },
+    "trial_ends_on": {
+      "type": "string"
+    },
+    "closed_on": {
+      "type": "string"
+    },
+    "source_demand_id": {
+      "type": "integer"
+    },
+    "note": {
+      "type": "string",
+      "format": "text"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "order_no",
+    "designer_name",
+    "company",
+    "status"
+  ],
+  "create_only": false
+}

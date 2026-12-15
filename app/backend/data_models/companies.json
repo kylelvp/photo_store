@@ -1,0 +1,56 @@
+{
+  "title": "companies",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string",
+      "unique": true
+    },
+    "industry": {
+      "type": "string"
+    },
+    "contact_name": {
+      "type": "string"
+    },
+    "contact_phone": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "scale": {
+      "type": "string",
+      "description": "团队规模区间"
+    },
+    "status": {
+      "type": "string",
+      "description": "lead/active/churned"
+    },
+    "first_seen_on": {
+      "type": "string"
+    },
+    "note": {
+      "type": "string",
+      "format": "text"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "status"
+  ],
+  "create_only": false
+}

@@ -1,0 +1,42 @@
+{
+  "title": "admin_members",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "member_sub": {
+      "type": "string",
+      "description": "Atoms 认证用户 id（等价于 user.id）",
+      "unique": true
+    },
+    "email": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "description": "admin / operator"
+    },
+    "granted_at": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "member_sub"
+  ],
+  "create_only": false
+}

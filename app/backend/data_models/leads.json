@@ -1,0 +1,62 @@
+{
+  "title": "leads",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer"
+    },
+    "lead_no": {
+      "type": "string",
+      "unique": true
+    },
+    "name": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "string"
+    },
+    "company": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string",
+      "description": "雇佣设计/企业定制/渠道合作/其他"
+    },
+    "message": {
+      "type": "string",
+      "format": "text"
+    },
+    "source": {
+      "type": "string",
+      "description": "contact_form/home_cta/case_page/pricing"
+    },
+    "status": {
+      "type": "string",
+      "description": "new/contacted/qualified/closed"
+    },
+    "owner": {
+      "type": "string"
+    },
+    "created_on": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time",
+      "read_only": true
+    }
+  },
+  "required": [
+    "id",
+    "lead_no",
+    "name",
+    "contact",
+    "status"
+  ],
+  "create_only": false
+}
